@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+@theme {
+    --color-primary: #ff8901;
+    --color-secondary: #fb923c;
+    --font-playfair: "Playfair", serif;
+    --container-center: true;
+    --container-padding: 1rem;
+    --container-padding-sm: 2rem;
+    --container-padding-lg: 4rem;
+    --container-padding-xl: 5rem;
+    --container-padding-2xl: 6rem;
+}
+
+@layer components {
+    .primary-btn {
+        @apply bg-primary text-white font-semibold py-3 px-6 rounded-md hover:scale-110 duration-300;
+    }
+}
+
+@layer utilities {
+    .drop-shadow {
+        filter: drop-shadow(-6px 8px 15px rgb(0, 0, 0, 0.2));
+
+    }
+}
